@@ -19,8 +19,7 @@ Page 3 – Room & Booking Insights Revenue by Room Category Booking Lead Time An
 
 Page 4 – Cancellations Analysis Cancellation Rate by Hotel & Room Type Cumulative Cancellations Lost Revenue due to Cancellations MoM/WoW Cancellation Growth
 
-• Business Impact & Insights Revenue Optimization: Identify pricing and demand patterns Operational Efficiency: Improve occupancy and capacity planning
-
+• Business Impact & Insights Revenue Optimization: 
+Identify pricing and demand patterns Operational Efficiency: Improve occupancy and capacity planning
 Loss Reduction: Detect high-risk cancellation segments
-
 Strategic Decisions: Support management with real-time insights
